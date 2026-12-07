@@ -1,19 +1,21 @@
+# Uploaded images
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment secrets
 .env
 .env.*
 !.env.example
-venv/
-.venv/
-__pycache__/
-*.py[cod]
+
+# Frontend
 node_modules/
 dist/
-build/
-.pytest_cache/
-.ruff_cache/
-.coverage
-htmlcov/
+
+# Logs
 *.log
-*.sqlite3
-*.db
-.DS_Store
-Thumbs.db
